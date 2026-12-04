@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.playertracker.twa",
+        "sha256_cert_fingerprints": ["E5:CD:65:B3:D1:C1:1F:6B:48:C7:30:FA:4F:38:08:5B:9E:47:12:D7:BB:B9:8B:44:70:02:06:6A:95:A8:C1:32"]
+      }
+    }]
